@@ -3,9 +3,9 @@
     Require all denied
 </FilesMatch>
 
-# Block public access to AI skill folders (/.claude/, /.agents/); /.well-known/ unaffected
+# Block public access to AI skill + PLOS folders (/.claude/, /.agents/, /.plos/); /.well-known/ unaffected
 RewriteEngine On
-RewriteRule ^\.(claude|agents)(/|$) - [F,L]
+RewriteRule ^\.(claude|agents|plos)(/|$) - [F,L]
 
 # Branded 404 page (approved edit 2026-10-16)
 ErrorDocument 404 /404.html
